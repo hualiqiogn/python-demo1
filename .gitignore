@@ -1,0 +1,15 @@
+# 绝对不要上传真实的密钥文件！
+.env
+
+# Python 缓存和虚拟环境
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# IDE 配置
+.idea/
+.vscode/
+*.swp
